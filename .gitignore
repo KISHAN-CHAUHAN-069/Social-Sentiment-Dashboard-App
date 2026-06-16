@@ -1,0 +1,31 @@
+# Environments
+venv/
+.venv/
+env/
+**/venv/
+**/env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+**/__pycache__/
+
+# Node / JS
+node_modules/
+dist/
+**/node_modules/
+**/dist/
+
+# Local configuration
+.env
+**/.env
+*.local
+.env.*.local
+
+# Databases and logs
+*.db
+*.sqlite
+*.log
+logs/
+.system_generated/
