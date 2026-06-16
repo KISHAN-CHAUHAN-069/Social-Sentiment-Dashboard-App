@@ -1,3 +1,8 @@
+import sys
+import os
+# Add the parent directory of backend to sys.path so that absolute imports work when running this file directly
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
